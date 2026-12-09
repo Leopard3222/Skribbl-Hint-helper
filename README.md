@@ -13,18 +13,32 @@ A small panel for [skribbl.io](https://skribbl.io) that shows every word fitting
 - **Stays out of the way.** Drag the panel anywhere, or collapse it with the – button. Its position is remembered.
 - **Private.** It only reads the skribbl page and makes no network requests of its own.
 
-## What you need
-
-- A desktop browser: Chrome, Edge, Firefox, Opera or Brave
-- A userscript manager extension: [Tampermonkey](https://www.tampermonkey.net/) (recommended) or [Violentmonkey](https://violentmonkey.github.io/)
-  - In Chrome/Edge, you may also need to turn on **Developer mode** on the Extensions page (or "Allow user scripts" in Tampermonkey's extension details) for userscripts to run.
-
 ## Install
 
-1. Install Tampermonkey or Violentmonkey.
-2. Open the script's **Raw** link: `skribbl-hint-helper.user.js` → **Raw**.
-3. Click **Install** on the page that opens.
-4. Go to skribbl.io and join a game. The yellow Hint Helper panel appears on the right.
+### Step 1: Get a userscript manager
+Install one of these free browser extensions:
+- **[Tampermonkey](https://www.tampermonkey.net/)** (recommended): Chrome, Edge, Firefox, Opera, Brave
+- **[Violentmonkey](https://violentmonkey.github.io/)**: Chrome, Edge, Firefox
+
+**Chrome / Edge users:** userscripts won't run until you allow them:
+- Go to `chrome://extensions` (or `edge://extensions`), turn on **Developer mode** (top right), **or**
+- Click **Details** on Tampermonkey and turn on **Allow User Scripts**.
+
+
+### Step 2: Play
+Go to [skribbl.io](https://skribbl.io) and join a game. The yellow **Hint Helper** panel appears on the right side of the screen.
+
+### Didn't get an Install button?
+If clicking the link just shows code, install it by hand:
+1. Click the Tampermonkey/Violentmonkey icon in your toolbar → **Create a new script**.
+2. Delete the example code that's already there.
+3. Copy all the code from the link above and paste it in.
+4. Press **Ctrl+S** to save.
+
+(Scripts installed by hand don't update automatically. Use the link if you can.)
+
+### Updates
+If you installed using the link, updates are installed automatically when a new version is published here.
 
 Updates install automatically when a new version is published here.
 
