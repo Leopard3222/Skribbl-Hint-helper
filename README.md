@@ -25,7 +25,12 @@ Install one of these free browser extensions:
 - Click **Details** on Tampermonkey and turn on **Allow User Scripts**.
 
 
-### Step 2: Play
+### Step 2: Install the helper
+1. **[Click here to install Skribbl Hint Helper](https://raw.githubusercontent.com/YOUR-USERNAME/skribbl-hint-helper/main/skribbl-hint-helper.user.js)**
+2. Tampermonkey/Violentmonkey opens a page showing the script. Click **Install**.
+
+
+### Step 3: Play
 Go to [skribbl.io](https://skribbl.io) and join a game. The yellow **Hint Helper** panel appears on the right side of the screen.
 
 ### Didn't get an Install button?
