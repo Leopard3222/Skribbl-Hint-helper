@@ -26,7 +26,7 @@ Install one of these free browser extensions:
 
 
 ### Step 2: Install the helper
-1. **[Click here to install Skribbl Hint Helper](https://raw.githubusercontent.com/YOUR-USERNAME/skribbl-hint-helper/main/skribbl-hint-helper.user.js)**
+1. **[Click here to install Skribbl Hint Helper](https://raw.githubusercontent.com/Leopard3222/skribbl-hint-helper/main/skribbl-hint-helper.user.js)**
 2. Tampermonkey/Violentmonkey opens a page showing the script. Click **Install**.
 
 
